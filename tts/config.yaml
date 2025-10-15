@@ -1,0 +1,36 @@
+# Tamil TTS Configuration
+
+# Text to be converted to speech
+text: "ஹாய், எப்படி இருக்கிறீர்கள்? காலை உணவாக என்ன சாப்பிட்டீர்கள்? சிங்கப்பூரில் நீங்கள் எவ்வளவு காலமாக இருக்கிறீர்கள்? உங்கள் சாதாரண நாள் எப்படி போகும்?"
+
+# Output settings
+output:
+  file: "out_ta.wav"
+  format: "wav"
+
+# Model configurations
+models:
+  # ParlerTTS configuration
+  parler_tts:
+    model_name: "ai4bharat/indic-parler-tts"
+    description: "Tamil male, natural and clear, medium pace."
+    device: "auto"  # auto, cpu, cuda:0, etc.
+    
+  # Meta MMS-TTS configuration
+  mms_tts:
+    model_name: "facebook/mms-tts-tam"
+    device: "auto"  # auto, cpu, cuda:0, etc.
+    sampling_rate: 16000  # Default sampling rate
+
+# Audio processing settings
+audio:
+  normalize: true
+  remove_silence: false
+  trim_start: 0.0
+  trim_end: 0.0
+
+# Performance settings
+performance:
+  use_torch_no_grad: true
+  batch_size: 1
+  max_length: 512
