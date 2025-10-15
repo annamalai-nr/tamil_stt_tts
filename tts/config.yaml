@@ -5,7 +5,8 @@ text: "ஹாய், எப்படி இருக்கிறீர்கள�
 
 # Output settings
 output:
-  file: "out_ta.wav"
+  parler_tts: "out_ta_parler.wav"
+  mms_tts: "out_ta_meta.wav"
   format: "wav"
 
 # Model configurations

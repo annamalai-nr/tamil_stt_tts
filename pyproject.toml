@@ -24,14 +24,16 @@ Homepage = "https://localhost"
 Repository = "https://localhost"
 
 [tool.hatch.build]
-packages = ["backend"]
+packages = ["stt", "tts"]
 include = [
-    "backend/*",
-    "backend/**/*"
+    "stt/*",
+    "stt/**/*",
+    "tts/*",
+    "tts/**/*"
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["backend"]
+packages = ["stt", "tts"]
 
 [tool.hatch.envs.default]
 type = "conda"
@@ -45,7 +47,7 @@ dependencies = [
 
 [tool.hatch.envs.default.scripts]
 start = "streamlit run app.py"
-transcribe = "python -m backend transcribe"
+transcribe = "python -m stt transcribe"
 test = "pytest tests/"
 lint = "ruff check ."
 format = "black ."

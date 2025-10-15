@@ -1,7 +1,7 @@
 import torch
 import scipy
 from transformers import VitsModel, AutoTokenizer
-from utils import load_config, get_device
+from tts.utils import load_config, get_device
 
 
 def generate_tamil_speech(config):
@@ -33,6 +33,6 @@ def generate_tamil_speech(config):
 
 if __name__ == "__main__":
     config = load_config()
-    # Override output file for meta model
-    config['output']['file'] = "out_ta_meta.wav"
+    # Set output file for meta model
+    config['output']['file'] = config['output']['mms_tts']
     generate_tamil_speech(config)

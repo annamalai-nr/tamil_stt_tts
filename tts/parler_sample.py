@@ -2,7 +2,7 @@ import torch
 import soundfile as sf
 from parler_tts import ParlerTTSForConditionalGeneration
 from transformers import AutoTokenizer
-from utils import load_config, get_device
+from tts.utils import load_config, get_device
 
 
 def generate_tamil_speech(config):
@@ -49,4 +49,6 @@ def generate_tamil_speech(config):
 
 if __name__ == "__main__":
     config = load_config()
+    # Set output file for parler model
+    config['output']['file'] = config['output']['parler_tts']
     generate_tamil_speech(config)

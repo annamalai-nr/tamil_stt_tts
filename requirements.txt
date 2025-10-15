@@ -17,3 +17,5 @@ accelerate>=0.28.0
 soundfile>=0.12.1
 safetensors>=0.4.2
 huggingface_hub>=0.24.5
+TTS
+scipy
